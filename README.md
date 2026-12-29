@@ -4,6 +4,22 @@ Gestão de encomendas, custos e produção por fornadas para confeitaria artesan
 
 Versão pública de um sistema feito sob medida para uma confeitaria. Marca, receitas, preços e dados da operação original foram retirados. Tudo que aparece aqui é fictício.
 
+## O problema
+
+Minha namorada vende tortas e cookies. A cada fornada, ela refazia as contas de ingredientes e custos ou consultava o bloco de notas do celular.
+
+## O resultado
+
+Ela informa o que vai produzir, por exemplo 20 cookies, e o sistema calcula quanto usar de cada ingrediente e quanto vai gastar. Ele separa o custo da embalagem inteira do custo da parte usada na receita. Ela usa o sistema na produção dela.
+
+## Como usei IA
+
+Levei o problema para a IA, expliquei quais cálculos precisavam ser automáticos e pedi que ela construísse o sistema. A programação foi feita por ela.
+
+**Como verifiquei:** comparei os ingredientes e o custo de uma receita real com um cálculo feito fora do sistema, e os resultados bateram.
+
+**O que aprendi no uso:** o erro de custo que encontramos veio de um preço digitado errado, não do cálculo. O resultado depende dos dados informados, por isso vale conferir os preços ao cadastrar os ingredientes.
+
 ## Uso
 
 - **Hoje** reúne a carga de produção, as próximas entregas e fichas com custo ou preço a conferir.
